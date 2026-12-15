@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folha de fórmulas do ensino médio</title>
+<meta name="description" content="Folha de fórmulas do ensino médio. Material gratuito para uso pessoal.">
+<meta name="robots" content="index, follow">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 Georgia, "Iowan Old Style", serif; color: #1c1915; background: #f6f3ec; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0.2rem 0 0.6rem; }
+h2 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
+.kicker { font: 600 0.72rem/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b4e2e; }
+.card { background: #fff; border: 1px solid #e4dccb; border-radius: 14px; padding: 0.9rem 1rem; margin: 0.7rem 0; }
+ol, ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+table { width: 100%; border-collapse: collapse; font: 15px/1.4 system-ui, sans-serif; }
+th, td { border: 1px solid #e4dccb; padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: #f3eee4; }
+.box { height: 2.2rem; }
+.note, footer { font: 0.85rem/1.45 system-ui, sans-serif; color: #5c564c; }
+a { color: #6b4e2e; }
+.noprint { margin-top: 1rem; }
+button, .btn { font: 600 0.95rem/1 system-ui, sans-serif; background: #1c1915; color: #fff; border: 0; border-radius: 999px; padding: 0.7rem 1rem; text-decoration: none; display: inline-block; }
+@media print {
+  body { background: #fff; }
+  .noprint { display: none !important; }
+  .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Para consultar, não para decorar sem entender</p>
+<h1>Folha de fórmulas do ensino médio</h1>
+
+<table>
+<tr><th>Nome</th><th>Expressão</th><th>O que é</th></tr>
+<tr><td>Retângulo</td><td>A = b · h</td><td>Área, base vezes altura.</td></tr>
+<tr><td>Triângulo</td><td>A = (b · h) / 2</td><td>Metade do retângulo com a mesma base e altura.</td></tr>
+<tr><td>Círculo</td><td>A = π r²</td><td>r é o raio, não o diâmetro. π ≈ 3,1416.</td></tr>
+<tr><td>Pitágoras</td><td>a² + b² = c²</td><td>Só no triângulo retângulo. c é o lado maior.</td></tr>
+<tr><td>Bhaskara</td><td>x = (−b ± √(b² − 4ac)) / (2a)</td><td>Raízes de ax² + bx + c = 0. Se o que está na raiz é negativo, não há raiz real.</td></tr>
+<tr><td>Reta</td><td>y = mx + b</td><td>m é a inclinação. b é o valor de y quando x = 0.</td></tr>
+<tr><td>Juros simples</td><td>J = C · i · t</td><td>C capital, i taxa no mesmo período de t. Juros não entram na base.</td></tr>
+<tr><td>Juros compostos</td><td>M = C (1 + i)^t</td><td>M é o montante. A taxa incide sobre o que já corrigiu.</td></tr>
+</table>
+<p class="note">i e t precisam estar na mesma unidade. 2% ao mês durante 1 ano não é i = 0,02 e t = 1.</p>
+
+<p class="noprint"><button type="button" onclick="print()">Imprimir ou salvar em PDF</button></p>
+<p class="note">Conteúdo educativo de Guilherme Morais do Nascimento. Não substitui norma técnica, bula, parecer clínico nem contrato. <a href="https://fotostamanhoreal-sudo.github.io/For-matem-tica-/">Voltar ao site</a>.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabela de conversão para o campo</title>
+<meta name="description" content="Tabela de conversão para o campo. Material gratuito para uso pessoal.">
+<meta name="robots" content="index, follow">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 Georgia, "Iowan Old Style", serif; color: #1c1915; background: #f6f3ec; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0.2rem 0 0.6rem; }
+h2 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
+.kicker { font: 600 0.72rem/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b4e2e; }
+.card { background: #fff; border: 1px solid #e4dccb; border-radius: 14px; padding: 0.9rem 1rem; margin: 0.7rem 0; }
+ol, ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+table { width: 100%; border-collapse: collapse; font: 15px/1.4 system-ui, sans-serif; }
+th, td { border: 1px solid #e4dccb; padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: #f3eee4; }
+.box { height: 2.2rem; }
+.note, footer { font: 0.85rem/1.45 system-ui, sans-serif; color: #5c564c; }
+a { color: #6b4e2e; }
+.noprint { margin-top: 1rem; }
+button, .btn { font: 600 0.95rem/1 system-ui, sans-serif; background: #1c1915; color: #fff; border: 0; border-radius: 999px; padding: 0.7rem 1rem; text-decoration: none; display: inline-block; }
+@media print {
+  body { background: #fff; }
+  .noprint { display: none !important; }
+  .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Medidas que mais se misturam</p>
+<h1>Tabela de conversão para o campo</h1>
+
+<p>Use a coluna da sua região. “Alqueire” sem o estado não é uma medida só.</p>
+<table>
+<tr><th>De</th><th>Para</th><th>Fator</th></tr>
+<tr><td>1 hectare</td><td>metro quadrado</td><td>10.000 m²</td></tr>
+<tr><td>1 alqueire paulista</td><td>hectare</td><td>2,42 ha (24.200 m²)</td></tr>
+<tr><td>1 alqueire mineiro</td><td>hectare</td><td>4,84 ha (48.400 m²)</td></tr>
+<tr><td>1 alqueire do Norte</td><td>hectare</td><td>2,7225 ha (27.225 m²)</td></tr>
+<tr><td>1 saca</td><td>quilograma</td><td>60 kg, na saca usual de grão</td></tr>
+<tr><td>1 arroba</td><td>quilograma</td><td>15 kg</td></tr>
+<tr><td>1 km</td><td>metro</td><td>1.000 m</td></tr>
+<tr><td>°C para °F</td><td>Fahrenheit</td><td>°F = °C × 1,8 + 32</td></tr>
+</table>
+<p class="note">Contrato e escritura mandam mais do que esta tabela. Se o documento define o alqueire, vale o documento. O conversor do site faz a conta no navegador: <a href="https://conversorrural.com.br/">conversorrural.com.br</a>.</p>
+
+<p class="noprint"><button type="button" onclick="print()">Imprimir ou salvar em PDF</button></p>
+<p class="note">Conteúdo educativo de Guilherme Morais do Nascimento. Não substitui norma técnica, bula, parecer clínico nem contrato. <a href="https://conversorrural.com.br/">Voltar ao site</a>.</p>
+</main>
+</body>
+</html>
